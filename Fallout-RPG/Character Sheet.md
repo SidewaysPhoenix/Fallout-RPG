@@ -12252,7 +12252,7 @@ function vkParseYamlPerk(file,content) {
   const other=String(data.otherReq ?? "").trim(),modifier=String(data.otherReqModifier ?? "").trim();
   const prefix=modifier===""?"":vkPerkBoolean(data.otherReqModifier)?"Is a ":"Not a ";
   return {name,sourcePath:file.path,maxRank,levelReq,step,special,effects,currentOnly:vkPerkBoolean(data.showCurrentRankEffectOnly),
-    other:other?prefix+other:"",trait:/Trait\.md$/i.test(file.path),reading:/^Read\b/i.test(other),companion:/^Companion$/i.test(other)&&modifier!==""&&vkPerkBoolean(data.otherReqModifier)};
+    other:other?prefix+other:"",trait:/Trait\.md$/i.test(file.path),reading:/^Read\b/i.test(other),companion:/^Companion$/i.test(other)&&modifier!==""&&vkPerkBoolean(data.otherReqModifier),gmApproval:/^GM\s+approval$/i.test(other)};
 }
 async function fetchPerkData(force=false) {
   if(!force && cachedPerkData)return cachedPerkData;
@@ -12406,7 +12406,7 @@ async function openYamlPerkPicker() {
   const search=vkPerkNode("input","vk-perk-search");search.type="search";search.placeholder="Search perks and traits…";search.setAttribute("aria-label","Search perks and traits");
   const filters=vkPerkNode("div","vk-perk-picker-filters");
   function checkbox(text){const label=vkPerkNode("label"),input=vkPerkNode("input");input.type="checkbox";input.setAttribute("aria-label",text);label.append(input,document.createTextNode(text));filters.append(label);input.onchange=paint;return {label,input};}
-  const all=checkbox("Show all perks"),ownedFilter=checkbox("Include owned ranks"),reading=checkbox("Include reading perks"),traits=checkbox("Include traits"),companions=checkbox("Include companion perks"),newOnly=checkbox("Only newly available");newOnly.label.hidden=true;
+  const all=checkbox("Show all perks"),ownedFilter=checkbox("Include owned ranks"),reading=checkbox("Include reading perks"),traits=checkbox("Include traits"),companions=checkbox("Include companion perks"),gmApproval=checkbox("Include GM approval perks"),newOnly=checkbox("Only newly available");newOnly.label.hidden=true;
   controls.append(modes,plan,search,filters);
   const browser=vkPerkNode("div","vk-perk-browser"),list=vkPerkNode("div","vk-perk-results"),detail=vkPerkNode("section","vk-perk-detail");detail.setAttribute("aria-label","Selected perk");browser.append(list,detail);body.append(controls,browser);
   const footer=vkPerkNode("div","vk-perk-picker-footer"),status=vkPerkNode("div","vk-perk-picker-muted","Loading perk definitions…"),add=vkPerkNode("button","vk-button-primary","Select a perk");status.setAttribute("role","status");status.setAttribute("aria-live","polite");add.disabled=true;footer.append(status,add);dialog.modal.append(body,footer);
@@ -12416,7 +12416,7 @@ async function openYamlPerkPicker() {
     if(!sameCharacter())return;
     const values=planning?planned:vkPerkValues(),base=vkPerkValues(),rows=loadStoredPerks(),term=search.value.trim().toLowerCase();
     shown=definitions.filter(def=>{
-      if((def.reading&&!reading.input.checked)||(def.trait&&!traits.input.checked)||(def.companion&&!companions.input.checked))return false;
+      if((def.reading&&!reading.input.checked)||(def.trait&&!traits.input.checked)||(def.companion&&!companions.input.checked)||(def.gmApproval&&!gmApproval.input.checked))return false;
       if(!`${def.name} ${def.other}`.toLowerCase().includes(term))return false;
       const rank=vkPerkOwnedRank(def,rows);
       if(planning&&newOnly.input.checked)return vkPerkNewRanks(def,rank,base,planned).length>0;
