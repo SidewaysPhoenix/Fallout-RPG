@@ -14,12 +14,12 @@
           "maximized": false
         },
         "DESKTOP-78GLE0N": {
-          "x": 175,
-          "y": -727,
-          "width": 1296,
-          "height": 736,
+          "x": 753,
+          "y": 0,
+          "width": 750,
+          "height": 954,
           "fullscreen": false,
-          "maximized": true
+          "maximized": false
         }
       }
     }

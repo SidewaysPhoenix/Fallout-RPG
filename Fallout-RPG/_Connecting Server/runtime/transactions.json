@@ -2065,5 +2065,39 @@
     ],
     "sales": [],
     "vendorCaps": 769
+  },
+  "txn-mx2i0b6o-hy9v2oij": {
+    "ok": true,
+    "transactionId": "txn-mx2i0b6o-hy9v2oij",
+    "clientId": "trade-bb63f900-1caa-4609-b466-1b6f178bedaf",
+    "playerName": "Jay Graham (Man) OU-69",
+    "vendorId": "farmer-ted",
+    "vendorName": "Farmer Ted",
+    "completedAt": 1795996606039,
+    "buyTotal": 80,
+    "sellTotal": 0,
+    "vendorPayout": 0,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/food/bloodbug meat.md::bloodbug meat::FOOD",
+        "qty": 8,
+        "unitPrice": 10,
+        "payload": {
+          "name": "[[Bloodbug Meat]]",
+          "yamlName": "Bloodbug Meat",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Food/Bloodbug Meat.md",
+          "category": "FOOD",
+          "qty": "8",
+          "baseCost": 8,
+          "cost": "8",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [],
+    "vendorCaps": 346
   }
 }

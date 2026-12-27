@@ -1,8 +1,8 @@
 {
-  "revision": 362,
-  "savedAt": "2026-11-08T23:14:24.979Z",
+  "revision": 418,
+  "savedAt": "2026-12-27T16:48:48.559Z",
   "draft": {
-    "revision": 40,
+    "revision": 43,
     "quests": [
       {
         "id": "quest-85db24e1-5a00-4cf9-ab8b-ddf12d7f1f1b",
@@ -399,6 +399,65 @@
             "id": "objective-7b01524f-3c6e-48e9-a8a2-617c57b40f7d",
             "text": "Acquire a short range radio dish for Rivet City to fulfill the Mayors contract.",
             "status": "active",
+            "optional": true,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "quest-b2b87938-5b98-446a-849f-c550874580b3",
+        "title": "Under the Boot",
+        "kind": "quest",
+        "status": "completed",
+        "description": "",
+        "reward": "",
+        "gmNotes": "",
+        "visible": true,
+        "objectives": [
+          {
+            "id": "objective-3e176937-4fee-4025-8098-a8fc16e1e02f",
+            "text": "Side with the merchant to trade slaves",
+            "status": "failed",
+            "optional": true,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "quest-436f73f1-4463-4dfc-9c4c-ab834829c8c7",
+        "title": "Broken Links",
+        "kind": "quest",
+        "status": "active",
+        "description": "",
+        "reward": "",
+        "gmNotes": "",
+        "visible": true,
+        "objectives": [
+          {
+            "id": "objective-629ec70b-78ed-4f96-853a-66471868189b",
+            "text": "Figure out who was buying slaves at Tenpenny Tower",
+            "status": "active",
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "objective-32f86b17-36e4-4b0b-b3b7-f9bd57fd5482",
+            "text": "Sell the slaves to Paradise Falls",
+            "status": "active",
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "objective-e000b8d4-39da-4b6c-88c9-98da68a02d7d",
+            "text": "Free the slaves",
+            "status": "active",
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "objective-57a174af-48eb-4035-bd39-1714eb1cd561",
+            "text": "Kill the slave trading merchant Mercer",
+            "status": "completed",
             "optional": true,
             "visible": true
           }

@@ -1,6 +1,6 @@
 {
-  "revision": 40,
-  "publishedAt": "2026-11-08T23:14:24.241Z",
+  "revision": 43,
+  "publishedAt": "2026-12-27T16:48:47.840Z",
   "quests": [
     {
       "id": "quest-85db24e1-5a00-4cf9-ab8b-ddf12d7f1f1b",
@@ -304,6 +304,34 @@
           "id": "objective-fa37e0a9-77b1-4098-ac9e-18f81ec78dcb",
           "text": "All out of Money, now what?",
           "status": "active",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "quest-b2b87938-5b98-446a-849f-c550874580b3",
+      "title": "Under the Boot",
+      "kind": "quest",
+      "status": "completed",
+      "objectives": [
+        {
+          "id": "objective-3e176937-4fee-4025-8098-a8fc16e1e02f",
+          "text": "Side with the merchant to trade slaves",
+          "status": "failed",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "quest-436f73f1-4463-4dfc-9c4c-ab834829c8c7",
+      "title": "Broken Links",
+      "kind": "quest",
+      "status": "active",
+      "objectives": [
+        {
+          "id": "objective-57a174af-48eb-4035-bd39-1714eb1cd561",
+          "text": "Kill the slave trading merchant Mercer",
+          "status": "completed",
           "optional": true
         }
       ]
