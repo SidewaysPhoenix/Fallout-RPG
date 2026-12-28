@@ -1,0 +1,1647 @@
+{
+  "vendorId": "mr-finch",
+  "name": "Mr. Finch (Tenpenny Tower)",
+  "caps": 4,
+  "buyMultiplier": 1.35,
+  "sellMultiplier": 0.8,
+  "inventory": [
+    {
+      "name": "[[10mm Round]]",
+      "yamlName": "10mm Round",
+      "sourcePath": "Fallout-RPG/Items/Ammo/10mm Round.md",
+      "category": "AMMO",
+      "qty": "11",
+      "baseCost": 2,
+      "cost": "2",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Baton]]",
+      "yamlName": "Baton",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Baton.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 15,
+      "cost": "15",
+      "weight": "2",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[38]]",
+      "yamlName": "38",
+      "sourcePath": "Fallout-RPG/Items/Ammo/38.md",
+      "category": "AMMO",
+      "qty": "10",
+      "baseCost": 1,
+      "cost": "1",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Cryolator]]",
+      "yamlName": "Cryolator",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Big Guns/Cryolator.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 340,
+      "cost": "340",
+      "weight": "19",
+      "selected": false,
+      "addons": [
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Cryolator Mods/Crystallizing Barrel.md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Cryolator Mods/Crystallizing Barrel|Crystallizing Barrel]]",
+          "type": "mod"
+        }
+      ],
+      "instanceId": "mod-my69c6hj-yrv5kkrh",
+      "generatedName": "Crystallized Cryolator"
+    },
+    {
+      "name": "[[Berserk]]",
+      "yamlName": "Berserk",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Syringer Ammo/Berserk.md",
+      "category": "AMMO",
+      "qty": "6",
+      "baseCost": 50,
+      "cost": "50",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Gamma Round]]",
+      "yamlName": "Gamma Round",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Gamma Round.md",
+      "category": "AMMO",
+      "qty": "6",
+      "baseCost": 10,
+      "cost": "10",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Pipe Bolt-Action]]",
+      "yamlName": "Pipe Bolt-Action",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Bolt-Action.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 30,
+      "cost": "30",
+      "weight": "3",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Lead Pipe]]",
+      "yamlName": "Lead Pipe",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Lead Pipe.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 19,
+      "cost": "19",
+      "weight": "4",
+      "selected": false,
+      "addons": [
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Lead Pipe/Spiked (Lead Pipe).md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Lead Pipe/Spiked (Lead Pipe)|Spiked]]",
+          "type": "mod"
+        }
+      ],
+      "instanceId": "mod-my69c6hk-xw5krt6r",
+      "generatedName": "Spiked Lead Pipe"
+    },
+    {
+      "name": "[[40mm Grenade]]",
+      "yamlName": "40mm Grenade",
+      "sourcePath": "Fallout-RPG/Items/Ammo/40mm Grenade.md",
+      "category": "AMMO",
+      "qty": "3",
+      "baseCost": 20,
+      "cost": "20",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Knuckles]]",
+      "yamlName": "Knuckles",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Knuckles.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 10,
+      "cost": "10",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Black Powder Rifle]]",
+      "yamlName": "Black Powder Rifle",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Black Powder Rifle.md",
+      "category": "WEAPONS",
+      "qty": "2",
+      "baseCost": 60,
+      "cost": "60",
+      "weight": "6",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Pipe Gun]]",
+      "yamlName": "Pipe Gun",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Gun.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 45,
+      "cost": "45",
+      "weight": "4",
+      "selected": false,
+      "addons": [
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Finned Barrel.md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Finned Barrel|Finned Barrel]]",
+          "type": "mod"
+        }
+      ],
+      "instanceId": "mod-my69c6hk-6j4jgohn",
+      "generatedName": "Finned Pipe Gun"
+    },
+    {
+      "name": "[[Pipe Gun]]",
+      "yamlName": "Pipe Gun",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Gun.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 30,
+      "cost": "30",
+      "weight": "2",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Tomahawk]]",
+      "yamlName": "Tomahawk",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Throwing/Tomahawk.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 15,
+      "cost": "15",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Machete]]",
+      "yamlName": "Machete",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Machete.md",
+      "category": "WEAPONS",
+      "qty": "2",
+      "baseCost": 25,
+      "cost": "25",
+      "weight": "2",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[357 Magnum Revolver]]",
+      "yamlName": "357 Magnum Revolver",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/357 Magnum Revolver.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 110,
+      "cost": "110",
+      "weight": "2",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Laser Musket]]",
+      "yamlName": "Laser Musket",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Energy/Laser Musket.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 57,
+      "cost": "57",
+      "weight": "13",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Flare]]",
+      "yamlName": "Flare",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Flare.md",
+      "category": "AMMO",
+      "qty": "3",
+      "baseCost": 1,
+      "cost": "1",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[357 Magnum]]",
+      "yamlName": "357 Magnum",
+      "sourcePath": "Fallout-RPG/Items/Ammo/357 Magnum.md",
+      "category": "AMMO",
+      "qty": "7",
+      "baseCost": 2,
+      "cost": "2",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Gatling Gun]]",
+      "yamlName": "Gatling Gun",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Big Guns/Gatling Gun.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 440,
+      "cost": "440",
+      "weight": "23",
+      "selected": false,
+      "addons": [
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Gatling Gun/Grip Mod/Comfort Grip (Gatling Gun).md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Gatling Gun/Grip Mod/Comfort Grip (Gatling Gun)|Comfort Grip]]",
+          "type": "mod"
+        }
+      ],
+      "instanceId": "mod-my69c6hl-77j18cgj",
+      "generatedName": "Comfort Grip Gatling Gun"
+    },
+    {
+      "name": "[[Arrow]]",
+      "yamlName": "Arrow",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Arrow.md",
+      "category": "AMMO",
+      "qty": "11",
+      "baseCost": 2,
+      "cost": "2",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Missile]]",
+      "yamlName": "Missile",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Missile.md",
+      "category": "AMMO",
+      "qty": "2",
+      "baseCost": 25,
+      "cost": "25",
+      "weight": "7",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Rolling Pin]]",
+      "yamlName": "Rolling Pin",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Rolling Pin.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 13,
+      "cost": "13",
+      "weight": "1",
+      "selected": false,
+      "addons": [
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Rolling Pin/Sharp (Rolling Pin).md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Rolling Pin/Sharp (Rolling Pin)|Sharp]]",
+          "type": "mod"
+        }
+      ],
+      "instanceId": "mod-my69c6hl-7apsovxj",
+      "generatedName": "Sharp Rolling Pin"
+    },
+    {
+      "name": "[[Rolling Pin]]",
+      "yamlName": "Rolling Pin",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Rolling Pin.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 10,
+      "cost": "10",
+      "weight": "1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[25mm Grenade]]",
+      "yamlName": "25mm Grenade",
+      "sourcePath": "Fallout-RPG/Items/Ammo/25mm Grenade.md",
+      "category": "AMMO",
+      "qty": "2",
+      "baseCost": 8,
+      "cost": "8",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Acid Concentrate]]",
+      "yamlName": "Acid Concentrate",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Acid Concentrate.md",
+      "category": "AMMO",
+      "qty": "6",
+      "baseCost": 2,
+      "cost": "2",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[22LR]]",
+      "yamlName": "22LR",
+      "sourcePath": "Fallout-RPG/Items/Ammo/22LR.md",
+      "category": "AMMO",
+      "qty": "7",
+      "baseCost": 1,
+      "cost": "1",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Syringer]]",
+      "yamlName": "Syringer",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Syringer.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 132,
+      "cost": "132",
+      "weight": "6",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[50 Ball]]",
+      "yamlName": "50 Ball",
+      "sourcePath": "Fallout-RPG/Items/Ammo/50 Ball.md",
+      "category": "AMMO",
+      "qty": "7",
+      "baseCost": 1,
+      "cost": "1",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Switchblade]]",
+      "yamlName": "Switchblade",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Switchblade.md",
+      "category": "WEAPONS",
+      "qty": "2",
+      "baseCost": 20,
+      "cost": "20",
+      "weight": "1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Harpoon]]",
+      "yamlName": "Harpoon",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Harpoon.md",
+      "category": "AMMO",
+      "qty": "3",
+      "baseCost": 3,
+      "cost": "3",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Sniper Rifle]]",
+      "yamlName": "Sniper Rifle",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Sniper Rifle.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 300,
+      "cost": "300",
+      "weight": "10",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Pump-Action Shotgun]]",
+      "yamlName": "Pump-Action Shotgun",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pump-Action Shotgun.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 94,
+      "cost": "94",
+      "weight": "13",
+      "selected": false,
+      "addons": [
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Gun Sights/Reflex Sight.md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Gun Sights/Reflex Sight|Reflex Sight]]",
+          "type": "mod"
+        },
+        {
+          "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Muzzle/Bayonet.md",
+          "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Muzzle/Bayonet|Bayonet]]",
+          "type": "mod"
+        }
+      ],
+      "instanceId": "mod-my69c6hm-t34fvdrk",
+      "generatedName": "Tactical Bayoneted Pump-Action Shotgun"
+    },
+    {
+      "name": "[[Pump-Action Shotgun]]",
+      "yamlName": "Pump-Action Shotgun",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pump-Action Shotgun.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 70,
+      "cost": "70",
+      "weight": "11",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Walking Cane]]",
+      "yamlName": "Walking Cane",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Walking Cane.md",
+      "category": "WEAPONS",
+      "qty": "2",
+      "baseCost": 10,
+      "cost": "10",
+      "weight": "2",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Plasma Cartridge]]",
+      "yamlName": "Plasma Cartridge",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Plasma Cartridge.md",
+      "category": "AMMO",
+      "qty": "37",
+      "baseCost": 5,
+      "cost": "5",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Bleed-Out]]",
+      "yamlName": "Bleed-Out",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Syringer Ammo/Bleed-Out.md",
+      "category": "AMMO",
+      "qty": "5",
+      "baseCost": 17,
+      "cost": "17",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Railway Spike]]",
+      "yamlName": "Railway Spike",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Railway Spike.md",
+      "category": "AMMO",
+      "qty": "10",
+      "baseCost": 1,
+      "cost": "1",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[5mm]]",
+      "yamlName": "5mm",
+      "sourcePath": "Fallout-RPG/Items/Ammo/5mm.md",
+      "category": "AMMO",
+      "qty": "150",
+      "baseCost": 1,
+      "cost": "1",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Pipe Wrench]]",
+      "yamlName": "Pipe Wrench",
+      "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Pipe Wrench.md",
+      "category": "WEAPONS",
+      "qty": "1",
+      "baseCost": 30,
+      "cost": "30",
+      "weight": "2",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Radscorpion Venom]]",
+      "yamlName": "Radscorpion Venom",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Syringer Ammo/Radscorpion Venom.md",
+      "category": "AMMO",
+      "qty": "5",
+      "baseCost": 65,
+      "cost": "65",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[5.56mm]]",
+      "yamlName": "5.56mm",
+      "sourcePath": "Fallout-RPG/Items/Ammo/5.56mm.md",
+      "category": "AMMO",
+      "qty": "11",
+      "baseCost": 2,
+      "cost": "2",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Rad-X]]",
+      "yamlName": "",
+      "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Rad-X.md",
+      "qty": "1",
+      "cost": "40",
+      "weight": "<1",
+      "selected": false,
+      "category": "CHEMS",
+      "baseCost": 40
+    },
+    {
+      "name": "[[Deathclaw Steak]]",
+      "yamlName": "",
+      "sourcePath": "Fallout-RPG/Items/Consumables/Food/Deathclaw Steak.md",
+      "qty": "4",
+      "cost": "130",
+      "selected": false,
+      "category": "FOOD",
+      "weight": "1",
+      "baseCost": 130
+    },
+    {
+      "name": "[[Junk]]",
+      "yamlName": "Junk",
+      "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Junk.md",
+      "qty": "56",
+      "cost": "30",
+      "weight": "2",
+      "selected": false,
+      "category": "MISC",
+      "instanceName": "Deathclaw Claw",
+      "baseCost": 30
+    },
+    {
+      "name": "[[Backpack, Small]]",
+      "yamlName": "Backpack, Small",
+      "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Backpack, Small.md",
+      "category": "MISC",
+      "qty": "1",
+      "baseCost": 30,
+      "cost": "30",
+      "weight": "-",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Daddy-O]]",
+      "yamlName": "",
+      "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Daddy-O.md",
+      "qty": "1",
+      "cost": "50",
+      "weight": "<1",
+      "selected": false,
+      "category": "CHEMS",
+      "baseCost": 50
+    },
+    {
+      "name": "[[Deluxe Toolkit]]",
+      "yamlName": "Deluxe Toolkit",
+      "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Deluxe Toolkit.md",
+      "qty": "1",
+      "cost": "150",
+      "weight": "20",
+      "selected": false,
+      "category": "MISC",
+      "baseCost": 150
+    },
+    {
+      "name": "[[DownHomeCookin'Magazine]]",
+      "yamlName": "Down Home Cookin'",
+      "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Books and Magazines/Magazines/Backwoodsman/DownHomeCookin'Magazine.md",
+      "qty": "1",
+      "cost": "100",
+      "weight": "<1",
+      "selected": false,
+      "category": "MISC",
+      "baseCost": 100
+    },
+    {
+      "name": "[[DuckandCover!Magazine]]",
+      "yamlName": "Duck and Cover!",
+      "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Books and Magazines/Magazines/DuckandCover!Magazine.md",
+      "qty": "1",
+      "cost": "100",
+      "weight": "<1",
+      "selected": false,
+      "category": "MISC",
+      "baseCost": 100
+    },
+    {
+      "name": "[[Fusion Core]]",
+      "yamlName": "Fusion Core",
+      "sourcePath": "Fallout-RPG/Items/Ammo/Fusion Core.md",
+      "qty": "2",
+      "cost": "200",
+      "weight": "4",
+      "selected": false,
+      "category": "AMMO",
+      "chargeUnits": [
+        {
+          "instanceId": "core-mv2tqtc9-alhkx5u",
+          "charges": 12,
+          "maxCharges": 12,
+          "weaponShotsRemaining": 600
+        },
+        {
+          "instanceId": "core-mv2tqzeu-v6211za",
+          "charges": 12,
+          "maxCharges": 12,
+          "weaponShotsRemaining": 600
+        }
+      ],
+      "baseCost": 200
+    },
+    {
+      "name": "[[GiantInsectsInvade!Magazine]]",
+      "yamlName": "Giant Insects Invade!",
+      "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Books and Magazines/Magazines/Astoundingly Awesome Tales/GiantInsectsInvade!Magazine.md",
+      "qty": "1",
+      "cost": "100",
+      "weight": "<1",
+      "selected": false,
+      "category": "MISC",
+      "baseCost": 100
+    },
+    {
+      "name": "[[Grape Mentats]]",
+      "yamlName": "Grape Mentats",
+      "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Grape Mentats.md",
+      "category": "CHEMS",
+      "qty": "1",
+      "baseCost": 60,
+      "cost": "60",
+      "weight": "<1",
+      "selected": false,
+      "addons": []
+    },
+    {
+      "name": "[[Great Khan Armor]]",
+      "yamlName": "Great Khan Armor",
+      "sourcePath": "Fallout-RPG/Items/Apparel/Outfits/Great Khan Armor.md",
+      "qty": "1",
+      "cost": "10",
+      "weight": "2",
+      "selected": false,
+      "category": "APPAREL",
+      "baseCost": 10
+    },
+    {
+      "name": "[[Radroach Meat]]",
+      "yamlName": "",
+      "sourcePath": "Fallout-RPG/Items/Consumables/Food/Radroach Meat.md",
+      "qty": "8",
+      "cost": "3",
+      "weight": "<1",
+      "selected": false,
+      "category": "FOOD",
+      "baseCost": 3
+    }
+  ],
+  "mode": "generated",
+  "randomConfig": {
+    "generatorVersion": 2,
+    "profileId": "weapons_dealer",
+    "tierId": "well_stocked",
+    "rarityBiasId": "normal",
+    "legendaryWeaponRateId": "rare",
+    "legendaryArmorRateId": "rare",
+    "regularModsEnabled": true,
+    "rareModsEnabled": false,
+    "stockOverrides": null,
+    "rarityOverrides": null,
+    "modComplexityMode": "linear-down-first",
+    "includeDirectories": "",
+    "excludeDirectories": "",
+    "includeFileNames": "",
+    "excludeFileNames": "",
+    "seed": "vendor:Mr. Finch:1798400691413",
+    "excludedFolders": [
+      "Fallout-RPG/Items/Weapons/Unique",
+      "Fallout-RPG/Items/Weapons/Custom",
+      "Fallout-RPG/Items/Apparel/Unique",
+      "Fallout-RPG/Items/Consumables/Quest",
+      "Fallout-RPG/Items/Tools and Utilities/Books and Magazines"
+    ]
+  },
+  "lastBuiltAt": 1798403665462,
+  "template": {
+    "caps": 872,
+    "buyMultiplier": 1,
+    "sellMultiplier": 0.5,
+    "inventory": [
+      {
+        "name": "[[Drone Cannon]]",
+        "yamlName": "Drone Cannon",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Big Guns/Drone Cannon.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 600,
+        "cost": "600",
+        "weight": "18",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[10mm Round]]",
+        "yamlName": "10mm Round",
+        "sourcePath": "Fallout-RPG/Items/Ammo/10mm Round.md",
+        "category": "AMMO",
+        "qty": "11",
+        "baseCost": 2,
+        "cost": "2",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Baton]]",
+        "yamlName": "Baton",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Baton.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 45,
+        "cost": "45",
+        "weight": "2",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Baton/Stun pack (Baton).md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Baton/Stun pack (Baton)|Stun Pack]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hi-sx5g3fvp",
+        "generatedName": "Stun Baton"
+      },
+      {
+        "name": "[[Baton]]",
+        "yamlName": "Baton",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Baton.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 15,
+        "cost": "15",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[9mm]]",
+        "yamlName": "9mm",
+        "sourcePath": "Fallout-RPG/Items/Ammo/9mm.md",
+        "category": "AMMO",
+        "qty": "15",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Plasma Grenade]]",
+        "yamlName": "Plasma Grenade",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Explosives/Plasma Grenade.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 135,
+        "cost": "135",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[38]]",
+        "yamlName": "38",
+        "sourcePath": "Fallout-RPG/Items/Ammo/38.md",
+        "category": "AMMO",
+        "qty": "10",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Cryolator]]",
+        "yamlName": "Cryolator",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Big Guns/Cryolator.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 340,
+        "cost": "340",
+        "weight": "19",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Cryolator Mods/Crystallizing Barrel.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Cryolator Mods/Crystallizing Barrel|Crystallizing Barrel]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hj-yrv5kkrh",
+        "generatedName": "Crystallized Cryolator"
+      },
+      {
+        "name": "[[Berserk]]",
+        "yamlName": "Berserk",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Syringer Ammo/Berserk.md",
+        "category": "AMMO",
+        "qty": "6",
+        "baseCost": 50,
+        "cost": "50",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Claw]]",
+        "yamlName": "Claw",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Automatron Melee Weapons/Claw.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 25,
+        "cost": "25",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Gamma Round]]",
+        "yamlName": "Gamma Round",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Gamma Round.md",
+        "category": "AMMO",
+        "qty": "6",
+        "baseCost": 10,
+        "cost": "10",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Cryo Mine]]",
+        "yamlName": "Cryo Mine",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Explosives/Cryo Mine.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 50,
+        "cost": "50",
+        "weight": "1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Smoke Grenade]]",
+        "yamlName": "Smoke Grenade",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Explosives/Smoke Grenade.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 40,
+        "cost": "40",
+        "weight": "1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Pipe Bolt-Action]]",
+        "yamlName": "Pipe Bolt-Action",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Bolt-Action.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 90,
+        "cost": "90",
+        "weight": "9",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/50 Receiver.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/50 Receiver|.50 Receiver]]",
+            "type": "mod"
+          },
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Long Barrel.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Long Barrel|Long Barrel]]",
+            "type": "mod"
+          },
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Stock Mods/Full Stock.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Stock Mods/Full Stock|Full Stock]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hk-8h6al7lp",
+        "generatedName": ".50 Long Pipe Bolt-Action"
+      },
+      {
+        "name": "[[Pipe Bolt-Action]]",
+        "yamlName": "Pipe Bolt-Action",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Bolt-Action.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 30,
+        "cost": "30",
+        "weight": "3",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Lead Pipe]]",
+        "yamlName": "Lead Pipe",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Lead Pipe.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 19,
+        "cost": "19",
+        "weight": "4",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Lead Pipe/Spiked (Lead Pipe).md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Lead Pipe/Spiked (Lead Pipe)|Spiked]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hk-xw5krt6r",
+        "generatedName": "Spiked Lead Pipe"
+      },
+      {
+        "name": "[[40mm Grenade]]",
+        "yamlName": "40mm Grenade",
+        "sourcePath": "Fallout-RPG/Items/Ammo/40mm Grenade.md",
+        "category": "AMMO",
+        "qty": "3",
+        "baseCost": 20,
+        "cost": "20",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Knuckles]]",
+        "yamlName": "Knuckles",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Knuckles.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 10,
+        "cost": "10",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Black Powder Rifle]]",
+        "yamlName": "Black Powder Rifle",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Black Powder Rifle.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 60,
+        "cost": "60",
+        "weight": "6",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Pipe Gun]]",
+        "yamlName": "Pipe Gun",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Gun.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 45,
+        "cost": "45",
+        "weight": "4",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Finned Barrel.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Finned Barrel|Finned Barrel]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hk-6j4jgohn",
+        "generatedName": "Finned Pipe Gun"
+      },
+      {
+        "name": "[[Pipe Gun]]",
+        "yamlName": "Pipe Gun",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Gun.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 30,
+        "cost": "30",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[44 Magnum]]",
+        "yamlName": "44 Magnum",
+        "sourcePath": "Fallout-RPG/Items/Ammo/44 Magnum.md",
+        "category": "AMMO",
+        "qty": "6",
+        "baseCost": 3,
+        "cost": "3",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Tomahawk]]",
+        "yamlName": "Tomahawk",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Throwing/Tomahawk.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 15,
+        "cost": "15",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Shotgun Shell]]",
+        "yamlName": "Shotgun Shell",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Shotgun Shell.md",
+        "category": "AMMO",
+        "qty": "9",
+        "baseCost": 3,
+        "cost": "3",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Machete]]",
+        "yamlName": "Machete",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Machete.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 37,
+        "cost": "37",
+        "weight": "2",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Machete/Serrated blade (Machete).md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Machete/Serrated blade (Machete)|Serrated Blade]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hk-fdupnri1",
+        "generatedName": "Serrated Machete"
+      },
+      {
+        "name": "[[Machete]]",
+        "yamlName": "Machete",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Machete.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 25,
+        "cost": "25",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[308]]",
+        "yamlName": "308",
+        "sourcePath": "Fallout-RPG/Items/Ammo/308.md",
+        "category": "AMMO",
+        "qty": "10",
+        "baseCost": 3,
+        "cost": "3",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[357 Magnum Revolver]]",
+        "yamlName": "357 Magnum Revolver",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/357 Magnum Revolver.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 138,
+        "cost": "138",
+        "weight": "3",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/Hair Trigger.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/Hair Trigger|Hair Trigger]]",
+            "type": "mod"
+          },
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Magazine/Large Magazine.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Magazine/Large Magazine|Large Magazine]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hl-5lceyj2e",
+        "generatedName": "Hair Trigger High Capacity 357 Magnum Revolver"
+      },
+      {
+        "name": "[[357 Magnum Revolver]]",
+        "yamlName": "357 Magnum Revolver",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/357 Magnum Revolver.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 110,
+        "cost": "110",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Laser Musket]]",
+        "yamlName": "Laser Musket",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Energy/Laser Musket.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 57,
+        "cost": "57",
+        "weight": "13",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Flare]]",
+        "yamlName": "Flare",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Flare.md",
+        "category": "AMMO",
+        "qty": "3",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Radium Rifle]]",
+        "yamlName": "Radium Rifle",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Radium Rifle.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 148,
+        "cost": "148",
+        "weight": "12",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Gun Sights/Short Night Vision Scope.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Gun Sights/Short Night Vision Scope|Short Night Vision Scope]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hl-ldjfibua",
+        "generatedName": "Night Vision Radium Rifle"
+      },
+      {
+        "name": "[[Construction Claw]]",
+        "yamlName": "Construction Claw",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Automatron Melee Weapons/Construction Claw.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 25,
+        "cost": "25",
+        "weight": "3",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[357 Magnum]]",
+        "yamlName": "357 Magnum",
+        "sourcePath": "Fallout-RPG/Items/Ammo/357 Magnum.md",
+        "category": "AMMO",
+        "qty": "7",
+        "baseCost": 2,
+        "cost": "2",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Gatling Gun]]",
+        "yamlName": "Gatling Gun",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Big Guns/Gatling Gun.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 440,
+        "cost": "440",
+        "weight": "23",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Gatling Gun/Grip Mod/Comfort Grip (Gatling Gun).md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Big Guns/Gatling Gun/Grip Mod/Comfort Grip (Gatling Gun)|Comfort Grip]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hl-77j18cgj",
+        "generatedName": "Comfort Grip Gatling Gun"
+      },
+      {
+        "name": "[[Arrow]]",
+        "yamlName": "Arrow",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Arrow.md",
+        "category": "AMMO",
+        "qty": "11",
+        "baseCost": 2,
+        "cost": "2",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Missile]]",
+        "yamlName": "Missile",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Missile.md",
+        "category": "AMMO",
+        "qty": "2",
+        "baseCost": 25,
+        "cost": "25",
+        "weight": "7",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Rolling Pin]]",
+        "yamlName": "Rolling Pin",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Rolling Pin.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 13,
+        "cost": "13",
+        "weight": "1",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Rolling Pin/Sharp (Rolling Pin).md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Melee Weapons/Rolling Pin/Sharp (Rolling Pin)|Sharp]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hl-7apsovxj",
+        "generatedName": "Sharp Rolling Pin"
+      },
+      {
+        "name": "[[Rolling Pin]]",
+        "yamlName": "Rolling Pin",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Rolling Pin.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 10,
+        "cost": "10",
+        "weight": "1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Fusion Core]]",
+        "yamlName": "Fusion Core",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Fusion Core.md",
+        "category": "AMMO",
+        "qty": "1",
+        "baseCost": 150,
+        "cost": "150",
+        "sourceBaseCost": 200,
+        "weight": "4",
+        "selected": false,
+        "addons": [],
+        "chargeUnits": [
+          {
+            "instanceId": "fusion-core-my69c6hl-m70woiz8",
+            "charges": 12,
+            "maxCharges": 16
+          }
+        ]
+      },
+      {
+        "name": "[[50]]",
+        "yamlName": "50",
+        "sourcePath": "Fallout-RPG/Items/Ammo/50.md",
+        "category": "AMMO",
+        "qty": "5",
+        "baseCost": 4,
+        "cost": "4",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[25mm Grenade]]",
+        "yamlName": "25mm Grenade",
+        "sourcePath": "Fallout-RPG/Items/Ammo/25mm Grenade.md",
+        "category": "AMMO",
+        "qty": "2",
+        "baseCost": 8,
+        "cost": "8",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Gas Grenade]]",
+        "yamlName": "Gas Grenade",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Gas Grenade.md",
+        "category": "AMMO",
+        "qty": "2",
+        "baseCost": 2,
+        "cost": "2",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Acid Concentrate]]",
+        "yamlName": "Acid Concentrate",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Acid Concentrate.md",
+        "category": "AMMO",
+        "qty": "6",
+        "baseCost": 2,
+        "cost": "2",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[22LR]]",
+        "yamlName": "22LR",
+        "sourcePath": "Fallout-RPG/Items/Ammo/22LR.md",
+        "category": "AMMO",
+        "qty": "7",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Syringer]]",
+        "yamlName": "Syringer",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Syringer.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 132,
+        "cost": "132",
+        "weight": "6",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[50 Ball]]",
+        "yamlName": "50 Ball",
+        "sourcePath": "Fallout-RPG/Items/Ammo/50 Ball.md",
+        "category": "AMMO",
+        "qty": "7",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Switchblade]]",
+        "yamlName": "Switchblade",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Switchblade.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 20,
+        "cost": "20",
+        "weight": "1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Harpoon]]",
+        "yamlName": "Harpoon",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Harpoon.md",
+        "category": "AMMO",
+        "qty": "3",
+        "baseCost": 3,
+        "cost": "3",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Sniper Rifle]]",
+        "yamlName": "Sniper Rifle",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Sniper Rifle.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 300,
+        "cost": "300",
+        "weight": "10",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Pump-Action Shotgun]]",
+        "yamlName": "Pump-Action Shotgun",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pump-Action Shotgun.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 94,
+        "cost": "94",
+        "weight": "13",
+        "selected": false,
+        "addons": [
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Gun Sights/Reflex Sight.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Gun Sights/Reflex Sight|Reflex Sight]]",
+            "type": "mod"
+          },
+          {
+            "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Muzzle/Bayonet.md",
+            "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Muzzle/Bayonet|Bayonet]]",
+            "type": "mod"
+          }
+        ],
+        "instanceId": "mod-my69c6hm-t34fvdrk",
+        "generatedName": "Tactical Bayoneted Pump-Action Shotgun"
+      },
+      {
+        "name": "[[Pump-Action Shotgun]]",
+        "yamlName": "Pump-Action Shotgun",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pump-Action Shotgun.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 70,
+        "cost": "70",
+        "weight": "11",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[45]]",
+        "yamlName": "45",
+        "sourcePath": "Fallout-RPG/Items/Ammo/45.md",
+        "category": "AMMO",
+        "qty": "12",
+        "baseCost": 3,
+        "cost": "3",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Walking Cane]]",
+        "yamlName": "Walking Cane",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Walking Cane.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 10,
+        "cost": "10",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Double-Barrel Shotgun]]",
+        "yamlName": "Double-Barrel Shotgun",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Double-Barrel Shotgun.md",
+        "category": "WEAPONS",
+        "qty": "2",
+        "baseCost": 39,
+        "cost": "39",
+        "weight": "9",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Plasma Cartridge]]",
+        "yamlName": "Plasma Cartridge",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Plasma Cartridge.md",
+        "category": "AMMO",
+        "qty": "15",
+        "baseCost": 5,
+        "cost": "5",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Bleed-Out]]",
+        "yamlName": "Bleed-Out",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Syringer Ammo/Bleed-Out.md",
+        "category": "AMMO",
+        "qty": "5",
+        "baseCost": 17,
+        "cost": "17",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Railway Spike]]",
+        "yamlName": "Railway Spike",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Railway Spike.md",
+        "category": "AMMO",
+        "qty": "10",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[5mm]]",
+        "yamlName": "5mm",
+        "sourcePath": "Fallout-RPG/Items/Ammo/5mm.md",
+        "category": "AMMO",
+        "qty": "150",
+        "baseCost": 1,
+        "cost": "1",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Pipe Wrench]]",
+        "yamlName": "Pipe Wrench",
+        "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Pipe Wrench.md",
+        "category": "WEAPONS",
+        "qty": "1",
+        "baseCost": 30,
+        "cost": "30",
+        "weight": "2",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[Radscorpion Venom]]",
+        "yamlName": "Radscorpion Venom",
+        "sourcePath": "Fallout-RPG/Items/Ammo/Syringer Ammo/Radscorpion Venom.md",
+        "category": "AMMO",
+        "qty": "5",
+        "baseCost": 65,
+        "cost": "65",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      },
+      {
+        "name": "[[5.56mm]]",
+        "yamlName": "5.56mm",
+        "sourcePath": "Fallout-RPG/Items/Ammo/5.56mm.md",
+        "category": "AMMO",
+        "qty": "11",
+        "baseCost": 2,
+        "cost": "2",
+        "weight": "<1",
+        "selected": false,
+        "addons": []
+      }
+    ],
+    "mode": "generated",
+    "randomConfig": {
+      "generatorVersion": 2,
+      "profileId": "weapons_dealer",
+      "tierId": "well_stocked",
+      "rarityBiasId": "normal",
+      "legendaryWeaponRateId": "rare",
+      "legendaryArmorRateId": "rare",
+      "regularModsEnabled": true,
+      "rareModsEnabled": false,
+      "stockOverrides": null,
+      "rarityOverrides": null,
+      "modComplexityMode": "linear-down-first",
+      "includeDirectories": "",
+      "excludeDirectories": "",
+      "includeFileNames": "",
+      "excludeFileNames": "",
+      "seed": "vendor:Mr. Finch:1798400691413",
+      "excludedFolders": [
+        "Fallout-RPG/Items/Weapons/Unique",
+        "Fallout-RPG/Items/Weapons/Custom",
+        "Fallout-RPG/Items/Apparel/Unique",
+        "Fallout-RPG/Items/Consumables/Quest",
+        "Fallout-RPG/Items/Tools and Utilities/Books and Magazines"
+      ]
+    },
+    "savedAt": 1798400702418
+  }
+}

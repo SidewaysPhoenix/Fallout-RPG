@@ -2099,5 +2099,889 @@
     ],
     "sales": [],
     "vendorCaps": 346
+  },
+  "txn-my69hlhz-iofosuna": {
+    "ok": true,
+    "transactionId": "txn-my69hlhz-iofosuna",
+    "clientId": "trade-fdd448bb-1ea7-4144-9962-db31e678bf9c",
+    "playerName": "doc",
+    "vendorId": "mr-finch",
+    "vendorName": "Mr. Finch (Tenpenny Tower)",
+    "completedAt": 1798400945584,
+    "buyTotal": 60,
+    "sellTotal": 32,
+    "vendorPayout": 32,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/44 magnum.md::44 magnum::AMMO",
+        "qty": 6,
+        "unitPrice": 5,
+        "payload": {
+          "name": "[[44 Magnum]]",
+          "yamlName": "44 Magnum",
+          "sourcePath": "Fallout-RPG/Items/Ammo/44 Magnum.md",
+          "category": "AMMO",
+          "qty": "6",
+          "baseCost": 3,
+          "cost": "3",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/50.md::50::AMMO",
+        "qty": 5,
+        "unitPrice": 6,
+        "payload": {
+          "name": "[[50]]",
+          "yamlName": "50",
+          "sourcePath": "Fallout-RPG/Items/Ammo/50.md",
+          "category": "AMMO",
+          "qty": "5",
+          "baseCost": 4,
+          "cost": "4",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/rad-x.md::rad-x::CHEMS",
+        "qty": 1,
+        "unitPrice": 32,
+        "payload": {
+          "name": "[[Rad-X]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Rad-X.md",
+          "qty": 3,
+          "cost": "40",
+          "weight": "<1",
+          "selected": false,
+          "category": "CHEMS",
+          "baseCost": 40
+        }
+      }
+    ],
+    "vendorCaps": 900
+  },
+  "txn-my69msdj-dhwc4uu5": {
+    "ok": true,
+    "transactionId": "txn-my69msdj-dhwc4uu5",
+    "clientId": "trade-4a719d25-450a-4e86-92cc-4f93a0db1970",
+    "playerName": "Jimmy Jon Bowman",
+    "vendorId": "mr-finch",
+    "vendorName": "Mr. Finch (Tenpenny Tower)",
+    "completedAt": 1798401188320,
+    "buyTotal": 6,
+    "sellTotal": 0,
+    "vendorPayout": 0,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/gas grenade.md::gas grenade::AMMO",
+        "qty": 2,
+        "unitPrice": 3,
+        "payload": {
+          "name": "[[Gas Grenade]]",
+          "yamlName": "Gas Grenade",
+          "sourcePath": "Fallout-RPG/Items/Ammo/Gas Grenade.md",
+          "category": "AMMO",
+          "qty": "2",
+          "baseCost": 2,
+          "cost": "2",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [],
+    "vendorCaps": 906
+  },
+  "txn-my69ozb2-uyx6mc73": {
+    "ok": true,
+    "transactionId": "txn-my69ozb2-uyx6mc73",
+    "clientId": "trade-4a719d25-450a-4e86-92cc-4f93a0db1970",
+    "playerName": "Jimmy Jon Bowman",
+    "vendorId": "miss-rodriguez",
+    "vendorName": "Miss Rodriguez (Tenpenny Tower)",
+    "completedAt": 1798401290662,
+    "buyTotal": 312,
+    "sellTotal": 0,
+    "vendorPayout": 0,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/ultra jet.md::ultra jet::CHEMS",
+        "qty": 4,
+        "unitPrice": 78,
+        "payload": {
+          "name": "[[Ultra Jet]]",
+          "yamlName": "Ultra Jet",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Ultra Jet.md",
+          "category": "CHEMS",
+          "qty": "5",
+          "baseCost": 67,
+          "cost": "67",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [],
+    "vendorCaps": 1159
+  },
+  "txn-my6a8ve9-yvf22owf": {
+    "ok": true,
+    "transactionId": "txn-my6a8ve9-yvf22owf",
+    "clientId": "trade-fdd448bb-1ea7-4144-9962-db31e678bf9c",
+    "playerName": "doc",
+    "vendorId": "mr-stitch",
+    "vendorName": "Mr. Stitch (Tenpenny Tower)",
+    "completedAt": 1798402217989,
+    "buyTotal": 165,
+    "sellTotal": 165,
+    "vendorPayout": 165,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/apparel/outfits/nuka-girl rocketsuit.md::nuka-girl rocketsuit::APPAREL",
+        "qty": 1,
+        "unitPrice": 165,
+        "payload": {
+          "name": "[[Nuka-Girl Rocketsuit]]",
+          "yamlName": "Nuka-Girl Rocketsuit",
+          "sourcePath": "Fallout-RPG/Items/Apparel/Outfits/Nuka-Girl Rocketsuit.md",
+          "category": "APPAREL",
+          "qty": "1",
+          "baseCost": 165,
+          "cost": "165",
+          "weight": "8",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/other consumables/stimpak diffuser.md::stimpak diffuser::MISC",
+        "qty": 1,
+        "unitPrice": 100,
+        "payload": {
+          "name": "[[Stimpak Diffuser]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Other Consumables/Stimpak Diffuser.md",
+          "qty": "1",
+          "cost": "200",
+          "weight": "<1",
+          "selected": false,
+          "category": "MISC",
+          "baseCost": 200
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/rad-x.md::rad-x::CHEMS",
+        "qty": 2,
+        "unitPrice": 20,
+        "payload": {
+          "name": "[[Rad-X]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Rad-X.md",
+          "qty": "2",
+          "cost": "40",
+          "weight": "<1",
+          "selected": false,
+          "category": "CHEMS",
+          "baseCost": 40
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/radaway (diluted).md::radaway (diluted)::CHEMS",
+        "qty": 1,
+        "unitPrice": 25,
+        "payload": {
+          "name": "[[RadAway (Diluted)]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/RadAway (Diluted).md",
+          "qty": "1",
+          "cost": "50",
+          "weight": "<1",
+          "selected": false,
+          "category": "CHEMS",
+          "baseCost": 50
+        }
+      }
+    ],
+    "vendorCaps": 486
+  },
+  "txn-my6afprw-he0n9bln": {
+    "ok": true,
+    "transactionId": "txn-my6afprw-he0n9bln",
+    "clientId": "trade-83f8e93f-660b-4736-825f-abe34bc17111",
+    "playerName": "Jay Graham (Man) OU-69",
+    "vendorId": "mr-stitch",
+    "vendorName": "Mr. Stitch (Tenpenny Tower)",
+    "completedAt": 1798402541431,
+    "buyTotal": 545,
+    "sellTotal": 0,
+    "vendorPayout": 0,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/apparel/outfits/brotherhood armored battlecoat.md::brotherhood armored battlecoat::APPAREL",
+        "qty": 1,
+        "unitPrice": 400,
+        "payload": {
+          "name": "[[Brotherhood Armored Battlecoat]]",
+          "yamlName": "Brotherhood Armored Battlecoat",
+          "sourcePath": "Fallout-RPG/Items/Apparel/Outfits/Brotherhood Armored Battlecoat.md",
+          "category": "APPAREL",
+          "qty": "1",
+          "baseCost": 400,
+          "cost": "400",
+          "weight": "20",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/apparel/clothing/underarmor suit.md::underarmor suit::APPAREL",
+        "qty": 1,
+        "unitPrice": 30,
+        "payload": {
+          "name": "[[Underarmor Suit]]",
+          "yamlName": "Underarmor Suit",
+          "sourcePath": "Fallout-RPG/Items/Apparel/Clothing/Underarmor Suit.md",
+          "category": "APPAREL",
+          "qty": "1",
+          "baseCost": 30,
+          "cost": "30",
+          "weight": "1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/apparel/outfits/hazmat suit.md::hazmat suit::APPAREL",
+        "qty": 1,
+        "unitPrice": 85,
+        "payload": {
+          "name": "[[Hazmat Suit]]",
+          "yamlName": "Hazmat Suit",
+          "sourcePath": "Fallout-RPG/Items/Apparel/Outfits/Hazmat Suit.md",
+          "category": "APPAREL",
+          "qty": "1",
+          "baseCost": 85,
+          "cost": "85",
+          "weight": "5",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/generic/backpack, small.md::backpack, small::MISC",
+        "qty": 1,
+        "unitPrice": 30,
+        "payload": {
+          "name": "[[Backpack, Small]]",
+          "yamlName": "Backpack, Small",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Backpack, Small.md",
+          "category": "MISC",
+          "qty": "2",
+          "baseCost": 30,
+          "cost": "30",
+          "weight": "-",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [],
+    "vendorCaps": 1031
+  },
+  "txn-my6ars3g-uykvfb27": {
+    "ok": true,
+    "transactionId": "txn-my6ars3g-uykvfb27",
+    "clientId": "trade-090a2b32-623c-4487-8e26-73efc0524c0a",
+    "playerName": "doc",
+    "vendorId": "ms-cronch",
+    "vendorName": "Ms. Cronch",
+    "completedAt": 1798403100100,
+    "buyTotal": 71,
+    "sellTotal": 0,
+    "vendorPayout": 0,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/food/vegetable soup.md::vegetable soup::FOOD",
+        "qty": 3,
+        "unitPrice": 15,
+        "payload": {
+          "name": "[[Vegetable Soup]]",
+          "yamlName": "Vegetable Soup",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Food/Vegetable Soup.md",
+          "category": "FOOD",
+          "qty": "3",
+          "baseCost": 13,
+          "cost": "13",
+          "weight": "1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/food/sugar bombs.md::sugar bombs::FOOD",
+        "qty": 2,
+        "unitPrice": 13,
+        "payload": {
+          "name": "[[Sugar Bombs]]",
+          "yamlName": "Sugar Bombs",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Food/Sugar Bombs.md",
+          "category": "FOOD",
+          "qty": "12",
+          "baseCost": 11,
+          "cost": "11",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [],
+    "vendorCaps": 876
+  },
+  "txn-my6askdr-4ysniv4x": {
+    "ok": true,
+    "transactionId": "txn-my6askdr-4ysniv4x",
+    "clientId": "trade-91ec902b-ce38-4ef3-9f1d-d66604160426",
+    "playerName": "Jay Graham (Man) OU-69",
+    "vendorId": "ms-cronch",
+    "vendorName": "Ms. Cronch",
+    "completedAt": 1798403140799,
+    "buyTotal": 722,
+    "sellTotal": 0,
+    "vendorPayout": 0,
+    "forfeited": 0,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/psycho jet.md::psycho jet::CHEMS",
+        "qty": 2,
+        "unitPrice": 81,
+        "payload": {
+          "name": "[[Psycho Jet]]",
+          "yamlName": "Psycho Jet",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Psycho Jet.md",
+          "category": "CHEMS",
+          "qty": "4",
+          "baseCost": 70,
+          "cost": "70",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/food/radscorpion egg.md::radscorpion egg::FOOD",
+        "qty": 10,
+        "unitPrice": 56,
+        "payload": {
+          "name": "[[Radscorpion Egg]]",
+          "yamlName": "Radscorpion Egg",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Food/Radscorpion Egg.md",
+          "category": "FOOD",
+          "qty": "10",
+          "baseCost": 48,
+          "cost": "48",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      }
+    ],
+    "sales": [],
+    "vendorCaps": 1598
+  },
+  "txn-my6atkzo-xx625yk2": {
+    "ok": true,
+    "transactionId": "txn-my6atkzo-xx625yk2",
+    "clientId": "trade-2d633841-0d0e-4bf2-b95c-f7554335c4fc",
+    "playerName": "Jimmy Jon Bowman",
+    "vendorId": "mr-finch",
+    "vendorName": "Mr. Finch (Tenpenny Tower)",
+    "completedAt": 1798403184837,
+    "buyTotal": 0,
+    "sellTotal": 416,
+    "vendorPayout": 416,
+    "forfeited": 0,
+    "purchases": [],
+    "sales": [
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/food/deathclaw steak.md::deathclaw steak::FOOD",
+        "qty": 4,
+        "unitPrice": 104,
+        "payload": {
+          "name": "[[Deathclaw Steak]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Food/Deathclaw Steak.md",
+          "qty": "4",
+          "cost": "130",
+          "selected": false,
+          "category": "FOOD",
+          "weight": "1",
+          "baseCost": 130
+        }
+      }
+    ],
+    "vendorCaps": 490
+  },
+  "txn-my6axu73-hd0jdcsp": {
+    "ok": true,
+    "transactionId": "txn-my6axu73-hd0jdcsp",
+    "clientId": "trade-d7518db9-e3f8-4052-9d76-386e2199b2df",
+    "playerName": "Jay Graham (Man) OU-69",
+    "vendorId": "mr-finch",
+    "vendorName": "Mr. Finch (Tenpenny Tower)",
+    "completedAt": 1798403387019,
+    "buyTotal": 928,
+    "sellTotal": 1344,
+    "vendorPayout": 490,
+    "forfeited": 854,
+    "purchases": [
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/308.md::308::AMMO",
+        "qty": 10,
+        "unitPrice": 5,
+        "payload": {
+          "name": "[[308]]",
+          "yamlName": "308",
+          "sourcePath": "Fallout-RPG/Items/Ammo/308.md",
+          "category": "AMMO",
+          "qty": "10",
+          "baseCost": 3,
+          "cost": "3",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/shotgun shell.md::shotgun shell::AMMO",
+        "qty": 9,
+        "unitPrice": 5,
+        "payload": {
+          "name": "[[Shotgun Shell]]",
+          "yamlName": "Shotgun Shell",
+          "sourcePath": "Fallout-RPG/Items/Ammo/Shotgun Shell.md",
+          "category": "AMMO",
+          "qty": "9",
+          "baseCost": 3,
+          "cost": "3",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/9mm.md::9mm::AMMO",
+        "qty": 15,
+        "unitPrice": 2,
+        "payload": {
+          "name": "[[9mm]]",
+          "yamlName": "9mm",
+          "sourcePath": "Fallout-RPG/Items/Ammo/9mm.md",
+          "category": "AMMO",
+          "qty": "15",
+          "baseCost": 1,
+          "cost": "1",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/45.md::45::AMMO",
+        "qty": 12,
+        "unitPrice": 5,
+        "payload": {
+          "name": "[[45]]",
+          "yamlName": "45",
+          "sourcePath": "Fallout-RPG/Items/Ammo/45.md",
+          "category": "AMMO",
+          "qty": "12",
+          "baseCost": 3,
+          "cost": "3",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "instance::mod-my69c6hk-8h6al7lp",
+        "qty": 1,
+        "unitPrice": 122,
+        "payload": {
+          "name": "[[Pipe Bolt-Action]]",
+          "yamlName": "Pipe Bolt-Action",
+          "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/Pipe Bolt-Action.md",
+          "category": "WEAPONS",
+          "qty": "1",
+          "baseCost": 90,
+          "cost": "90",
+          "weight": "9",
+          "selected": false,
+          "addons": [
+            {
+              "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/50 Receiver.md",
+              "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/50 Receiver|.50 Receiver]]",
+              "type": "mod"
+            },
+            {
+              "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Long Barrel.md",
+              "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Barrel Mods/Long Barrel|Long Barrel]]",
+              "type": "mod"
+            },
+            {
+              "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Stock Mods/Full Stock.md",
+              "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Stock Mods/Full Stock|Full Stock]]",
+              "type": "mod"
+            }
+          ],
+          "instanceId": "mod-my69c6hk-8h6al7lp",
+          "generatedName": ".50 Long Pipe Bolt-Action"
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/weapons/explosives/cryo mine.md::cryo mine::WEAPONS",
+        "qty": 1,
+        "unitPrice": 68,
+        "payload": {
+          "name": "[[Cryo Mine]]",
+          "yamlName": "Cryo Mine",
+          "sourcePath": "Fallout-RPG/Items/Weapons/Explosives/Cryo Mine.md",
+          "category": "WEAPONS",
+          "qty": "1",
+          "baseCost": 50,
+          "cost": "50",
+          "weight": "1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/weapons/explosives/plasma grenade.md::plasma grenade::WEAPONS",
+        "qty": 2,
+        "unitPrice": 183,
+        "payload": {
+          "name": "[[Plasma Grenade]]",
+          "yamlName": "Plasma Grenade",
+          "sourcePath": "Fallout-RPG/Items/Weapons/Explosives/Plasma Grenade.md",
+          "category": "WEAPONS",
+          "qty": "2",
+          "baseCost": 135,
+          "cost": "135",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "instance::mod-my69c6hl-5lceyj2e",
+        "qty": 1,
+        "unitPrice": 187,
+        "payload": {
+          "name": "[[357 Magnum Revolver]]",
+          "yamlName": "357 Magnum Revolver",
+          "sourcePath": "Fallout-RPG/Items/Weapons/Small Guns/357 Magnum Revolver.md",
+          "category": "WEAPONS",
+          "qty": "1",
+          "baseCost": 138,
+          "cost": "138",
+          "weight": "3",
+          "selected": false,
+          "addons": [
+            {
+              "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/Hair Trigger.md",
+              "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Receiver Mods/Hair Trigger|Hair Trigger]]",
+              "type": "mod"
+            },
+            {
+              "id": "Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Magazine/Large Magazine.md",
+              "link": "[[Fallout-RPG/Items/Mods/Weapon Mods/Small Guns/Magazine/Large Magazine|Large Magazine]]",
+              "type": "mod"
+            }
+          ],
+          "instanceId": "mod-my69c6hl-5lceyj2e",
+          "generatedName": "Hair Trigger High Capacity 357 Magnum Revolver"
+        }
+      }
+    ],
+    "sales": [
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/generic/junk.md::junk::MISC",
+        "qty": 56,
+        "unitPrice": 24,
+        "payload": {
+          "name": "[[Junk]]",
+          "yamlName": "Junk",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Junk.md",
+          "qty": "1",
+          "cost": "30",
+          "weight": "2",
+          "selected": false,
+          "category": "MISC",
+          "instanceName": "Deathclaw Claw",
+          "baseCost": 30
+        }
+      }
+    ],
+    "vendorCaps": 928
+  },
+  "txn-my6b3t8t-gkgs5iy9": {
+    "ok": true,
+    "transactionId": "txn-my6b3t8t-gkgs5iy9",
+    "clientId": "trade-d7518db9-e3f8-4052-9d76-386e2199b2df",
+    "playerName": "Jay Graham (Man) OU-69",
+    "vendorId": "mr-finch",
+    "vendorName": "Mr. Finch (Tenpenny Tower)",
+    "completedAt": 1798403665464,
+    "buyTotal": 0,
+    "sellTotal": 924,
+    "vendorPayout": 924,
+    "forfeited": 0,
+    "purchases": [],
+    "sales": [
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/generic/backpack, small.md::backpack, small::MISC",
+        "qty": 1,
+        "unitPrice": 24,
+        "payload": {
+          "name": "[[Backpack, Small]]",
+          "yamlName": "Backpack, Small",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Backpack, Small.md",
+          "category": "MISC",
+          "qty": "1",
+          "baseCost": 30,
+          "cost": "30",
+          "weight": "-",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/daddy-o.md::daddy-o::CHEMS",
+        "qty": 1,
+        "unitPrice": 40,
+        "payload": {
+          "name": "[[Daddy-O]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Daddy-O.md",
+          "qty": "1",
+          "cost": "50",
+          "weight": "<1",
+          "selected": false,
+          "category": "CHEMS",
+          "baseCost": 50
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/generic/deluxe toolkit.md::deluxe toolkit::MISC",
+        "qty": 1,
+        "unitPrice": 120,
+        "payload": {
+          "name": "[[Deluxe Toolkit]]",
+          "yamlName": "Deluxe Toolkit",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Generic/Deluxe Toolkit.md",
+          "qty": "1",
+          "cost": "150",
+          "weight": "20",
+          "selected": false,
+          "category": "MISC",
+          "baseCost": 150
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/books and magazines/magazines/backwoodsman/downhomecookin'magazine.md::downhomecookin'magazine::MISC",
+        "qty": 1,
+        "unitPrice": 80,
+        "payload": {
+          "name": "[[DownHomeCookin'Magazine]]",
+          "yamlName": "Down Home Cookin'",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Books and Magazines/Magazines/Backwoodsman/DownHomeCookin'Magazine.md",
+          "qty": "1",
+          "cost": "100",
+          "weight": "<1",
+          "selected": false,
+          "category": "MISC",
+          "baseCost": 100
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/books and magazines/magazines/duckandcover!magazine.md::duckandcover!magazine::MISC",
+        "qty": 1,
+        "unitPrice": 80,
+        "payload": {
+          "name": "[[DuckandCover!Magazine]]",
+          "yamlName": "Duck and Cover!",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Books and Magazines/Magazines/DuckandCover!Magazine.md",
+          "qty": "1",
+          "cost": "100",
+          "weight": "<1",
+          "selected": false,
+          "category": "MISC",
+          "baseCost": 100
+        }
+      },
+      {
+        "itemId": "core::core-mv2tqtc9-alhkx5u",
+        "qty": 1,
+        "unitPrice": 160,
+        "payload": {
+          "name": "[[Fusion Core]]",
+          "yamlName": "Fusion Core",
+          "sourcePath": "Fallout-RPG/Items/Ammo/Fusion Core.md",
+          "qty": "1",
+          "cost": "200",
+          "weight": "4",
+          "selected": false,
+          "category": "AMMO",
+          "chargeUnits": [
+            {
+              "instanceId": "core-mv2tqtc9-alhkx5u",
+              "charges": 12,
+              "maxCharges": 12,
+              "weaponShotsRemaining": 600
+            }
+          ],
+          "baseCost": 200
+        }
+      },
+      {
+        "itemId": "core::core-mv2tqzeu-v6211za",
+        "qty": 1,
+        "unitPrice": 160,
+        "payload": {
+          "name": "[[Fusion Core]]",
+          "yamlName": "Fusion Core",
+          "sourcePath": "Fallout-RPG/Items/Ammo/Fusion Core.md",
+          "qty": "1",
+          "cost": "200",
+          "weight": "4",
+          "selected": false,
+          "category": "AMMO",
+          "chargeUnits": [
+            {
+              "instanceId": "core-mv2tqzeu-v6211za",
+              "charges": 12,
+              "maxCharges": 12,
+              "weaponShotsRemaining": 600
+            }
+          ],
+          "baseCost": 200
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/tools and utilities/books and magazines/magazines/astoundingly awesome tales/giantinsectsinvade!magazine.md::giantinsectsinvade!magazine::MISC",
+        "qty": 1,
+        "unitPrice": 80,
+        "payload": {
+          "name": "[[GiantInsectsInvade!Magazine]]",
+          "yamlName": "Giant Insects Invade!",
+          "sourcePath": "Fallout-RPG/Items/Tools and Utilities/Books and Magazines/Magazines/Astoundingly Awesome Tales/GiantInsectsInvade!Magazine.md",
+          "qty": "1",
+          "cost": "100",
+          "weight": "<1",
+          "selected": false,
+          "category": "MISC",
+          "baseCost": 100
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/chems/grape mentats.md::grape mentats::CHEMS",
+        "qty": 1,
+        "unitPrice": 48,
+        "payload": {
+          "name": "[[Grape Mentats]]",
+          "yamlName": "Grape Mentats",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Chems/Grape Mentats.md",
+          "category": "CHEMS",
+          "qty": "1",
+          "baseCost": 60,
+          "cost": "60",
+          "weight": "<1",
+          "selected": false,
+          "addons": []
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/apparel/outfits/great khan armor.md::great khan armor::APPAREL",
+        "qty": 1,
+        "unitPrice": 8,
+        "payload": {
+          "name": "[[Great Khan Armor]]",
+          "yamlName": "Great Khan Armor",
+          "sourcePath": "Fallout-RPG/Items/Apparel/Outfits/Great Khan Armor.md",
+          "qty": "1",
+          "cost": "10",
+          "weight": "2",
+          "selected": false,
+          "category": "APPAREL",
+          "baseCost": 10
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/weapons/melee/machete.md::machete::WEAPONS",
+        "qty": 1,
+        "unitPrice": 20,
+        "payload": {
+          "name": "[[Machete]]",
+          "yamlName": "Machete",
+          "sourcePath": "Fallout-RPG/Items/Weapons/Melee/Machete.md",
+          "qty": "1",
+          "cost": "25",
+          "weight": "2",
+          "selected": false,
+          "category": "WEAPONS",
+          "baseCost": 25
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/ammo/plasma cartridge.md::plasma cartridge::AMMO",
+        "qty": 22,
+        "unitPrice": 4,
+        "payload": {
+          "name": "[[Plasma Cartridge]]",
+          "yamlName": "Plasma Cartridge",
+          "sourcePath": "Fallout-RPG/Items/Ammo/Plasma Cartridge.md",
+          "qty": 22,
+          "cost": "5",
+          "weight": "<1",
+          "selected": false,
+          "category": "AMMO",
+          "baseCost": 5
+        }
+      },
+      {
+        "itemId": "stack::fallout-rpg/items/consumables/food/radroach meat.md::radroach meat::FOOD",
+        "qty": 8,
+        "unitPrice": 2,
+        "payload": {
+          "name": "[[Radroach Meat]]",
+          "yamlName": "",
+          "sourcePath": "Fallout-RPG/Items/Consumables/Food/Radroach Meat.md",
+          "qty": "8",
+          "cost": "3",
+          "weight": "<1",
+          "selected": false,
+          "category": "FOOD",
+          "baseCost": 3
+        }
+      }
+    ],
+    "vendorCaps": 4
   }
 }
